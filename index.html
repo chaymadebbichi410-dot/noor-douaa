@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#f8e8f3">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
 
     <title>Noor & Douaa | نور قلبي ودعاء 🌸</title>
 
@@ -718,6 +720,16 @@
 <!-- ================================= -->
 
 <script src="noor.js" defer></script>
+
+
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .catch(error => console.log("Service Worker:", error));
+    });
+}
+</script>
 
 </body>
 </html>
